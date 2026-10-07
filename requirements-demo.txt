@@ -1,0 +1,4 @@
+reportlab
+pypdfium2
+Pillow
+httpx

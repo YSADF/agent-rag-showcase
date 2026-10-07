@@ -1,0 +1,52 @@
+id: 134
+event: run.status
+data: {"status": "queued", "trace_id": "102d74c59c7d413c8cb618c3911b41be"}
+
+id: 135
+event: workflow.selected
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "skill_id": "document_qa", "skill_version": "1.0.0", "stages": ["supervisor", "planner", "document_analyst", "document_operator", "critic", "report_writer"], "budget": {"max_steps": 8, "timeout_seconds": 300, "max_input_tokens": 120000, "max_output_tokens": 16000, "max_cost_usd": 5.0}}
+
+id: 136
+event: workflow.stage
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "stage": "supervisor", "status": "started"}
+
+id: 137
+event: workflow.stage
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "stage": "planner", "status": "completed", "plan": ["retrieve_evidence", "execute_allowed_tools", "validate_grounding", "report_result"], "allowed_tools": ["search_knowledge", "get_document_context", "search_memory"]}
+
+id: 138
+event: workflow.stage
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "stage": "document_analyst", "status": "completed", "document_count": 0, "parallel_document_retrieval": true}
+
+id: 139
+event: workflow.stage
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "stage": "document_operator", "status": "started"}
+
+id: 140
+event: run.status
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "status": "running"}
+
+id: 141
+event: tool.requested
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "call_id": "call_583305a3baab7a99cf81e484cef266a5", "name": "search_knowledge", "arguments": {"query": "项目 Cedar（C303）合同约定采购多少件 Sensor S-39？", "top_k": 8}, "requires_approval": false}
+
+id: 142
+event: run.status
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "status": "tool_running"}
+
+id: 143
+event: tool.started
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "call_id": "call_583305a3baab7a99cf81e484cef266a5", "name": "search_knowledge"}
+
+id: 144
+event: tool.completed
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "call_id": "call_583305a3baab7a99cf81e484cef266a5", "name": "search_knowledge", "ok": true, "summary": "Retrieved 8 document sources", "artifact_ids": [], "error_code": null, "latency_ms": 163.611, "degraded_reasons": []}
+
+id: 145
+event: run.status
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "status": "running"}
+
+id: 146
+event: run.failed
+data: {"trace_id": "102d74c59c7d413c8cb618c3911b41be", "error": "CompatibleAPIError"}
+

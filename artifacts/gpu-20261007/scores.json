@@ -1,0 +1,999 @@
+{
+  "scope": "18 generated documents / 24 Chinese questions. No independent human-labelled benchmark or external judge.",
+  "indexed_documents": 18,
+  "indexed_chunks": 60,
+  "retrieval": {
+    "keyword": {
+      "queries": 18,
+      "document_recall_at_5_chunks": 1.0,
+      "mrr_at_10_chunks": 0.6111111111111112,
+      "p50_seconds": 0.0140728740952909,
+      "degraded_queries": 0,
+      "per_query": [
+        {
+          "case_id": "A101-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.014104159083217382,
+          "degraded": false
+        },
+        {
+          "case_id": "A101-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.010495996102690697,
+          "degraded": false
+        },
+        {
+          "case_id": "A101-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.014273878186941147,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.01388720516115427,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.010452704038470984,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.014161403756588697,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.013871994335204363,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.010382952634245157,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.014114140067249537,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.014201072044670582,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.010561236180365086,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.01420838525518775,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.013859848026186228,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.013595773838460445,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.014041589107364416,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.014119768980890512,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.014284587930887938,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.014275702647864819,
+          "degraded": false
+        }
+      ]
+    },
+    "vector": {
+      "queries": 18,
+      "document_recall_at_5_chunks": 0.9814814814814815,
+      "mrr_at_10_chunks": 0.8055555555555556,
+      "p50_seconds": 0.05184007086791098,
+      "degraded_queries": 0,
+      "per_query": [
+        {
+          "case_id": "A101-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.035568260587751865,
+          "degraded": false
+        },
+        {
+          "case_id": "A101-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.03335939301177859,
+          "degraded": false
+        },
+        {
+          "case_id": "A101-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.03806859068572521,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.04159471020102501,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.046663244254887104,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.04340082220733166,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.04993525892496109,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.052733907010406256,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-audit",
+          "recall_at_5": 0.6666666666666666,
+          "mrr_at_10": 1.0,
+          "seconds": 0.04936071112751961,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.05167366983368993,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.05346738360822201,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06648286432027817,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.052006471902132034,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.05681735370308161,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.056221745908260345,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06844349671155214,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.06656873086467385,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06429300084710121,
+          "degraded": false
+        }
+      ]
+    },
+    "hybrid": {
+      "queries": 18,
+      "document_recall_at_5_chunks": 1.0,
+      "mrr_at_10_chunks": 0.7222222222222222,
+      "p50_seconds": 0.06467177905142307,
+      "degraded_queries": 0,
+      "per_query": [
+        {
+          "case_id": "A101-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.06774955987930298,
+          "degraded": false
+        },
+        {
+          "case_id": "A101-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.05935236904770136,
+          "degraded": false
+        },
+        {
+          "case_id": "A101-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06868239725008607,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06093474105000496,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.06744786212220788,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.0617848658002913,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06828942010179162,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.06820073304697871,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.0691187558695674,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06828371714800596,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.07040552422404289,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06876487284898758,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "seconds": 0.061895695980638266,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.06094003189355135,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06131465872749686,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06180204916745424,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "seconds": 0.06091838330030441,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.06121114222332835,
+          "degraded": false
+        }
+      ]
+    },
+    "hybrid+rerank": {
+      "queries": 18,
+      "document_recall_at_5_chunks": 1.0,
+      "mrr_at_10_chunks": 1.0,
+      "p50_seconds": 0.21843746094964445,
+      "degraded_queries": 0,
+      "per_query": [
+        {
+          "case_id": "A101-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.20984090585261583,
+          "degraded": false
+        },
+        {
+          "case_id": "A101-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.21200137119740248,
+          "degraded": false
+        },
+        {
+          "case_id": "A101-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.2175461621955037,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.21902194432914257,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.20394466910511255,
+          "degraded": false
+        },
+        {
+          "case_id": "B202-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.22394090797752142,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.21275442512705922,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.20769722433760762,
+          "degraded": false
+        },
+        {
+          "case_id": "C303-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.2185409809462726,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.23203211091458797,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.2120880540460348,
+          "degraded": false
+        },
+        {
+          "case_id": "D404-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.21948376996442676,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.21439397195354104,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.2367521282285452,
+          "degraded": false
+        },
+        {
+          "case_id": "E505-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.22101261606439948,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-qa-contract",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.21833394095301628,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-qa-acceptance",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.22332393005490303,
+          "degraded": false
+        },
+        {
+          "case_id": "F606-audit",
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "seconds": 0.2198117538355291,
+          "degraded": false
+        }
+      ]
+    }
+  },
+  "runs": {
+    "total": 24,
+    "completed": 24,
+    "failed": 0,
+    "field_checks_pass": 24,
+    "resolved_citation_ids": 73,
+    "total_citation_ids": 73,
+    "latency": {
+      "count": 24,
+      "population": "all measured cases including failures, except explicitly documented exclusions",
+      "p50_seconds": 14.716140263015404,
+      "p95_seconds": 42.22114844592288
+    },
+    "by_category": {
+      "qa": {
+        "total": 12,
+        "field_checks_pass": 12,
+        "completed": 12
+      },
+      "audit": {
+        "total": 6,
+        "field_checks_pass": 6,
+        "completed": 6
+      },
+      "insufficient": {
+        "total": 6,
+        "field_checks_pass": 6,
+        "completed": 6
+      }
+    }
+  },
+  "regression": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "model_provider": "controlled test doubles, not real-model accuracy"
+  },
+  "per_case": [
+    {
+      "case_id": "A101-qa-contract",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 2,
+      "resolved_citation_ids": 2,
+      "cited_documents": [
+        "A101-contract",
+        "A101-order"
+      ],
+      "seconds": 20.32219775719568,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "A101-qa-acceptance",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 1,
+      "resolved_citation_ids": 1,
+      "cited_documents": [
+        "A101-acceptance"
+      ],
+      "seconds": 13.798388768918812,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "A101-audit",
+      "category": "audit",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 10,
+      "resolved_citation_ids": 10,
+      "cited_documents": [
+        "A101-acceptance",
+        "A101-contract",
+        "A101-order"
+      ],
+      "seconds": 43.50127363111824,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "A101-insufficient",
+      "category": "insufficient",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "A101-order",
+        "B202-contract",
+        "D404-order"
+      ],
+      "seconds": 15.13489774800837,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "B202-qa-contract",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "B202-acceptance",
+        "B202-contract",
+        "B202-order"
+      ],
+      "seconds": 14.0779975252226,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "B202-qa-acceptance",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 1,
+      "resolved_citation_ids": 1,
+      "cited_documents": [
+        "B202-acceptance"
+      ],
+      "seconds": 13.018785687163472,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "B202-audit",
+      "category": "audit",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 8,
+      "resolved_citation_ids": 8,
+      "cited_documents": [
+        "B202-acceptance",
+        "B202-contract",
+        "B202-order"
+      ],
+      "seconds": 42.50675574084744,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "B202-insufficient",
+      "category": "insufficient",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "B202-contract",
+        "C303-acceptance",
+        "D404-acceptance"
+      ],
+      "seconds": 13.589266524184495,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "C303-qa-contract",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 1,
+      "resolved_citation_ids": 1,
+      "cited_documents": [
+        "C303-contract"
+      ],
+      "seconds": 14.310017128940672,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "C303-qa-acceptance",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 1,
+      "resolved_citation_ids": 1,
+      "cited_documents": [
+        "C303-acceptance"
+      ],
+      "seconds": 14.186311985366046,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "C303-audit",
+      "category": "audit",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "C303-acceptance",
+        "C303-contract",
+        "C303-order"
+      ],
+      "seconds": 36.60451843077317,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "C303-insufficient",
+      "category": "insufficient",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "A101-order",
+        "B202-contract",
+        "D404-order"
+      ],
+      "seconds": 15.382361251860857,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "D404-qa-contract",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 2,
+      "resolved_citation_ids": 2,
+      "cited_documents": [
+        "D404-contract",
+        "D404-order"
+      ],
+      "seconds": 13.555585431866348,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "D404-qa-acceptance",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 1,
+      "resolved_citation_ids": 1,
+      "cited_documents": [
+        "D404-acceptance"
+      ],
+      "seconds": 14.06330566527322,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "D404-audit",
+      "category": "audit",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 5,
+      "resolved_citation_ids": 5,
+      "cited_documents": [
+        "D404-acceptance",
+        "D404-contract",
+        "D404-order"
+      ],
+      "seconds": 40.34673877991736,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "D404-insufficient",
+      "category": "insufficient",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "C303-acceptance",
+        "C303-contract",
+        "E505-order"
+      ],
+      "seconds": 13.579122452065349,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "E505-qa-contract",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 2,
+      "resolved_citation_ids": 2,
+      "cited_documents": [
+        "E505-contract",
+        "E505-order"
+      ],
+      "seconds": 13.81545328302309,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "E505-qa-acceptance",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 1,
+      "resolved_citation_ids": 1,
+      "cited_documents": [
+        "E505-acceptance"
+      ],
+      "seconds": 14.59021000796929,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "E505-audit",
+      "category": "audit",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "E505-acceptance",
+        "E505-contract",
+        "E505-order"
+      ],
+      "seconds": 29.280348089989275,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "E505-insufficient",
+      "category": "insufficient",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "B202-contract",
+        "B202-order",
+        "C303-acceptance"
+      ],
+      "seconds": 14.842070518061519,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "F606-qa-contract",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 1,
+      "resolved_citation_ids": 1,
+      "cited_documents": [
+        "F606-contract"
+      ],
+      "seconds": 15.65637700771913,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "F606-qa-acceptance",
+      "category": "qa",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 1,
+      "resolved_citation_ids": 1,
+      "cited_documents": [
+        "F606-acceptance"
+      ],
+      "seconds": 17.20534556498751,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "F606-audit",
+      "category": "audit",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 9,
+      "resolved_citation_ids": 9,
+      "cited_documents": [
+        "F606-acceptance",
+        "F606-contract",
+        "F606-order"
+      ],
+      "seconds": 40.60270710801706,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    },
+    {
+      "case_id": "F606-insufficient",
+      "category": "insufficient",
+      "status": "completed",
+      "answer_type_matches": true,
+      "required_numbers_present": true,
+      "required_documents_cited": true,
+      "citation_ids": 3,
+      "resolved_citation_ids": 3,
+      "cited_documents": [
+        "A101-contract",
+        "B202-contract",
+        "E505-contract"
+      ],
+      "seconds": 13.546921429689974,
+      "latency_excluded": false,
+      "field_checks_pass": true
+    }
+  ]
+}

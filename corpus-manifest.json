@@ -1,0 +1,318 @@
+{
+  "corpus_id": "procurement-synthetic-v1",
+  "ground_truth_origin": "generator parameters; AI-assisted public synthetic cases, no independent human review",
+  "documents": [
+    {
+      "document_key": "A101-contract",
+      "path": "samples/A101-contract.pdf",
+      "group": "A101",
+      "kind": "contract",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "dd3d0def6c1686dedc9a212d85068e1e19e962a1d1a2859586e2f02e8d8208a0",
+      "fields": {
+        "Project": "Aster",
+        "Group ID": "A101",
+        "Item": "Pump P-17",
+        "Contract quantity": 12,
+        "Unit": "pieces",
+        "Planned delivery": "2026-09-11"
+      }
+    },
+    {
+      "document_key": "A101-order",
+      "path": "samples/A101-order.pdf",
+      "group": "A101",
+      "kind": "order",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "24f67227b885efea161d445283b3ea56187922188d40a9549de52ff1cee483de",
+      "fields": {
+        "Project": "Aster",
+        "Group ID": "A101",
+        "Item": "Pump P-17",
+        "Order quantity": 12,
+        "Unit": "pieces",
+        "Contract reference": "A101-contract"
+      }
+    },
+    {
+      "document_key": "A101-acceptance",
+      "path": "samples/A101-acceptance.pdf",
+      "group": "A101",
+      "kind": "acceptance",
+      "input_kind": "scan_pdf",
+      "pages": 1,
+      "sha256": "204b7dfa19ea486f861ec8332e450bad89d180c8ae81bf56acb39768ed0372c1",
+      "fields": {
+        "Project": "Aster",
+        "Group ID": "A101",
+        "Item": "Pump P-17",
+        "Accepted quantity": 11,
+        "Unit": "pieces",
+        "Order reference": "A101-order"
+      }
+    },
+    {
+      "document_key": "B202-contract",
+      "path": "samples/B202-contract.pdf",
+      "group": "B202",
+      "kind": "contract",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "edf25b0fa56ea814518f923e63e631b700d4ad0307f5c04ec68bf90e56176c55",
+      "fields": {
+        "Project": "Birch",
+        "Group ID": "B202",
+        "Item": "Valve V-28",
+        "Contract quantity": 24,
+        "Unit": "pieces",
+        "Planned delivery": "2026-09-12"
+      }
+    },
+    {
+      "document_key": "B202-order",
+      "path": "samples/B202-order.pdf",
+      "group": "B202",
+      "kind": "order",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "5b732c4277fc8ee855ddf0946beccd51aacb83d0555415714525d23118bdda3c",
+      "fields": {
+        "Project": "Birch",
+        "Group ID": "B202",
+        "Item": "Valve V-28",
+        "Order quantity": 24,
+        "Unit": "pieces",
+        "Contract reference": "B202-contract"
+      }
+    },
+    {
+      "document_key": "B202-acceptance",
+      "path": "samples/B202-acceptance.pdf",
+      "group": "B202",
+      "kind": "acceptance",
+      "input_kind": "scan_pdf",
+      "pages": 1,
+      "sha256": "062b3caf52ca6af50a731d02a86d83975b97b7b68dcc51cc6d507d465f5d28de",
+      "fields": {
+        "Project": "Birch",
+        "Group ID": "B202",
+        "Item": "Valve V-28",
+        "Accepted quantity": 24,
+        "Unit": "pieces",
+        "Order reference": "B202-order"
+      }
+    },
+    {
+      "document_key": "C303-contract",
+      "path": "samples/C303-contract.pdf",
+      "group": "C303",
+      "kind": "contract",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "afbd6e4e593c7a7b145ce8ab6ea953c47b101042c6bd1af10ab1894d15eac59d",
+      "fields": {
+        "Project": "Cedar",
+        "Group ID": "C303",
+        "Item": "Sensor S-39",
+        "Contract quantity": 36,
+        "Unit": "pieces",
+        "Planned delivery": "2026-09-13"
+      }
+    },
+    {
+      "document_key": "C303-order",
+      "path": "samples/C303-order.pdf",
+      "group": "C303",
+      "kind": "order",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "1e11dc34ed5334d2554aaea0928dab6e0d246efd22a7fda116643421dd79817c",
+      "fields": {
+        "Project": "Cedar",
+        "Group ID": "C303",
+        "Item": "Sensor S-39",
+        "Order quantity": 30,
+        "Unit": "pieces",
+        "Contract reference": "C303-contract"
+      }
+    },
+    {
+      "document_key": "C303-acceptance",
+      "path": "samples/C303-acceptance.pdf",
+      "group": "C303",
+      "kind": "acceptance",
+      "input_kind": "scan_pdf",
+      "pages": 1,
+      "sha256": "01a67b23b144a2798f1af003b12b7c591b0a30af419f51aaf3d61682d62edbc0",
+      "fields": {
+        "Project": "Cedar",
+        "Group ID": "C303",
+        "Item": "Sensor S-39",
+        "Accepted quantity": 30,
+        "Unit": "pieces",
+        "Order reference": "C303-order"
+      }
+    },
+    {
+      "document_key": "D404-contract",
+      "path": "samples/D404-contract.pdf",
+      "group": "D404",
+      "kind": "contract",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "5316431bb5483e2219eff805cdbf41461b1c3c4760d4d576bb4092006cedfba2",
+      "fields": {
+        "Project": "Dahlia",
+        "Group ID": "D404",
+        "Item": "Motor M-42",
+        "Contract quantity": 18,
+        "Unit": "pieces",
+        "Planned delivery": "2026-09-14"
+      }
+    },
+    {
+      "document_key": "D404-order",
+      "path": "samples/D404-order.pdf",
+      "group": "D404",
+      "kind": "order",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "7774cdbd49a575f1a1614d636c609f4b2eaa487ecf34abe5ae4c1ad6dd66a7ec",
+      "fields": {
+        "Project": "Dahlia",
+        "Group ID": "D404",
+        "Item": "Motor M-42",
+        "Order quantity": 18,
+        "Unit": "pieces",
+        "Contract reference": "D404-contract"
+      }
+    },
+    {
+      "document_key": "D404-acceptance",
+      "path": "samples/D404-acceptance.pdf",
+      "group": "D404",
+      "kind": "acceptance",
+      "input_kind": "scan_pdf",
+      "pages": 1,
+      "sha256": "abc0b3e79037570092b578516b21b4386bf55ccf5677464ab8b4b51784c9c195",
+      "fields": {
+        "Project": "Dahlia",
+        "Group ID": "D404",
+        "Item": "Motor M-42",
+        "Accepted quantity": 16,
+        "Unit": "pieces",
+        "Order reference": "D404-order"
+      }
+    },
+    {
+      "document_key": "E505-contract",
+      "path": "samples/E505-contract.pdf",
+      "group": "E505",
+      "kind": "contract",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "ac9135227e336d1ab361f5b708fcab36947111dd1f472bc9c99e36dc67e431f5",
+      "fields": {
+        "Project": "Elm",
+        "Group ID": "E505",
+        "Item": "Gauge G-53",
+        "Contract quantity": 40,
+        "Unit": "pieces",
+        "Planned delivery": "2026-09-15"
+      }
+    },
+    {
+      "document_key": "E505-order",
+      "path": "samples/E505-order.pdf",
+      "group": "E505",
+      "kind": "order",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "6081fe7ec9f39ebd53c411920fb28d96e36f0aa796f66afed2c0ff4193182365",
+      "fields": {
+        "Project": "Elm",
+        "Group ID": "E505",
+        "Item": "Gauge G-53",
+        "Order quantity": 40,
+        "Unit": "pieces",
+        "Contract reference": "E505-contract"
+      }
+    },
+    {
+      "document_key": "E505-acceptance",
+      "path": "samples/E505-acceptance.pdf",
+      "group": "E505",
+      "kind": "acceptance",
+      "input_kind": "scan_pdf",
+      "pages": 1,
+      "sha256": "0bcb29603ffb4881812b0dce518efc7a51dc17db35ff4ef3914c7224376bbfa0",
+      "fields": {
+        "Project": "Elm",
+        "Group ID": "E505",
+        "Item": "Gauge G-53",
+        "Accepted quantity": 40,
+        "Unit": "pieces",
+        "Order reference": "E505-order"
+      }
+    },
+    {
+      "document_key": "F606-contract",
+      "path": "samples/F606-contract.pdf",
+      "group": "F606",
+      "kind": "contract",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "11d8000fbfec8e47fa61891cb979bf8dcdc3a1b8a4a225610fd27130c5618ab3",
+      "fields": {
+        "Project": "Fern",
+        "Group ID": "F606",
+        "Item": "Filter F-64",
+        "Contract quantity": 60,
+        "Unit": "pieces",
+        "Planned delivery": "2026-09-16"
+      }
+    },
+    {
+      "document_key": "F606-order",
+      "path": "samples/F606-order.pdf",
+      "group": "F606",
+      "kind": "order",
+      "input_kind": "native_pdf",
+      "pages": 1,
+      "sha256": "0ac2ddfbdbd25af4032264d8294ec75f12c2fb4741f46cc9ef07d62108e16521",
+      "fields": {
+        "Project": "Fern",
+        "Group ID": "F606",
+        "Item": "Filter F-64",
+        "Order quantity": 54,
+        "Unit": "pieces",
+        "Contract reference": "F606-contract"
+      }
+    },
+    {
+      "document_key": "F606-acceptance",
+      "path": "samples/F606-acceptance.pdf",
+      "group": "F606",
+      "kind": "acceptance",
+      "input_kind": "scan_pdf",
+      "pages": 1,
+      "sha256": "32c0a82e1ac75715c9faad08b4de4c2a2ce48f77fd420274cabc9b71efbe2c5e",
+      "fields": {
+        "Project": "Fern",
+        "Group ID": "F606",
+        "Item": "Filter F-64",
+        "Accepted quantity": 50,
+        "Unit": "pieces",
+        "Order reference": "F606-order"
+      }
+    }
+  ],
+  "case_count": 24,
+  "packages": {
+    "reportlab": "4.4.9",
+    "pypdfium2": "5.13.0"
+  },
+  "cases_sha256": "e3f5a695eac859eda17bedff1998d62337259b0648ac9558b9bc3d6f03844e84"
+}

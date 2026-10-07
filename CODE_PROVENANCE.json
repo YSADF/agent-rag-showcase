@@ -1,0 +1,23 @@
+[
+  {
+    "example": "examples/rrf.py",
+    "source_module": "rag_core/retrieval.py",
+    "source_sha256": "d9d827cb9b4d63c9d341059d3464fa6844b80b715a99476c290af25bc774803c",
+    "example_sha256": "db591eb6c56a9241a02b58aa6a61d1fcf45ec95d1de01587b383825765ffe531",
+    "adaptation": "Conceptual rank-fusion core only. Production also adds lexical relevance, filtering, query variants, reranking and neighbours."
+  },
+  {
+    "example": "examples/citation_guard.py",
+    "source_module": "rag_core/client.py",
+    "source_sha256": "27fde6202e7b09fc1f74e0df5de7c970eb3935402bd23b1bbe055fa36f3bcaf7",
+    "example_sha256": "3e7bc7f986ff64b36e2bc4f00f6444e56688b77efa2bf1f04c0053c7676db2c5",
+    "adaptation": "Simplified citation whitelist and answer-type constraints; semantic support is a separate check."
+  },
+  {
+    "example": "examples/approval_gate.py",
+    "source_module": "agent_core/runtime.py",
+    "source_sha256": "10a8287c0c0bbe898f6bcd7379427c71fc064083facc4c06d57f6548dc5dbdf7",
+    "example_sha256": "4702ab43ea338e4ac3cc123dcc2378f59a1347e3df4da7317b719203a213d986",
+    "adaptation": "Minimal adaptation of persisted approval and idempotency. Atomic DB report insert only; does not claim exactly-once external delivery."
+  }
+]

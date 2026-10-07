@@ -1,0 +1,27 @@
+{
+  "reviewer": "Codex-assisted inspection against frozen generator fields; not an independent human review",
+  "quantity_observation": "All 18 answerable cases report the expected quantities and consistency decision. Field checks alone do not prove this semantic observation.",
+  "source_attribution_issues": [
+    {
+      "case_id": "A101-audit",
+      "severity": "incorrect attribution",
+      "observation": "Narrative says contract quantity comes from A101-order.pdf; the order contains Order quantity and a contract reference, not Contract quantity."
+    },
+    {
+      "case_id": "D404-audit",
+      "severity": "incorrect attribution",
+      "observation": "Narrative assigns both contract and order quantities to D404-order.pdf; contract quantity belongs to D404-contract.pdf."
+    },
+    {
+      "case_id": "D404-qa-contract",
+      "severity": "incorrect attribution",
+      "observation": "Says both contract and order explicitly state Contract quantity. The order states Order quantity."
+    },
+    {
+      "case_id": "B202-qa-contract",
+      "severity": "overbroad attribution",
+      "observation": "Attributes contract procurement quantity to contract, order and acceptance collectively; these describe different stages."
+    }
+  ],
+  "limit": "No overall semantic-accuracy or hallucination-free score is claimed. Citation ID validity is a weaker check."
+}

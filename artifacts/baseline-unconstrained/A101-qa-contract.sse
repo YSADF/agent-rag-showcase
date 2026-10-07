@@ -1,0 +1,68 @@
+id: 1
+event: run.status
+data: {"status": "queued", "trace_id": "c1764f70fb794d0aa8ae002647201bc9"}
+
+id: 2
+event: workflow.selected
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "skill_id": "document_qa", "skill_version": "1.0.0", "stages": ["supervisor", "planner", "document_analyst", "document_operator", "critic", "report_writer"], "budget": {"max_steps": 8, "timeout_seconds": 300, "max_input_tokens": 120000, "max_output_tokens": 16000, "max_cost_usd": 5.0}}
+
+id: 3
+event: workflow.stage
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "stage": "supervisor", "status": "started"}
+
+id: 4
+event: workflow.stage
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "stage": "planner", "status": "completed", "plan": ["retrieve_evidence", "execute_allowed_tools", "validate_grounding", "report_result"], "allowed_tools": ["search_knowledge", "get_document_context", "search_memory"]}
+
+id: 5
+event: workflow.stage
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "stage": "document_analyst", "status": "completed", "document_count": 0, "parallel_document_retrieval": true}
+
+id: 6
+event: workflow.stage
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "stage": "document_operator", "status": "started"}
+
+id: 7
+event: run.status
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "status": "running"}
+
+id: 8
+event: tool.requested
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "call_id": "call_0947a3f633f7614f714ccaa0223b7225", "name": "search_knowledge", "arguments": {"query": "项目 Aster（A101）合同约定采购多少件 Pump P-17？", "top_k": 8}, "requires_approval": false}
+
+id: 9
+event: run.status
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "status": "tool_running"}
+
+id: 10
+event: tool.started
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "call_id": "call_0947a3f633f7614f714ccaa0223b7225", "name": "search_knowledge"}
+
+id: 11
+event: tool.completed
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "call_id": "call_0947a3f633f7614f714ccaa0223b7225", "name": "search_knowledge", "ok": true, "summary": "Retrieved 8 document sources", "artifact_ids": [], "error_code": null, "latency_ms": 163.388, "degraded_reasons": []}
+
+id: 12
+event: run.status
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "status": "running"}
+
+id: 13
+event: critic.completed
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "passed": true, "reason": "passed", "reflection_count": 0}
+
+id: 14
+event: citation
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "citation_ids": ["src_b64c91d77cd0b871", "src_4ac097bb9ef85b65"], "sources": [{"source_id": "src_b64c91d77cd0b871", "chunk_id": "b64c91d77cd0b871c6dca8420e284982", "document_id": "doc_6315b0cf6e6f46229e461715390c3de5", "filename": "A101-contract.pdf", "page_number": 1, "block_type": "text", "language": "ch", "bbox": [146, 157, 1002, 1276], "excerpt": "Procurement contract\nRecord ID: A101-contract\nFICTIONAL EVALUATION DOCUMENT - NO REAL TRANSACTION\nProject\nAster\nGroup ID\nA101\nItem\nPump P-17\nContract quantity\n12\nUnit\npieces\nPlanned delivery\n2026-09-11", "chunk_order": 0, "score": 0.03485314, "keyword_rank": 2, "vector_rank": 1, "lexical_score": 0.291333, "keyword_bm25": -6.835189786805964, "keyword_match_modes": ["relaxed"], "rerank_rank": 1, "rerank_score": 0.999595582485199}, {"source_id": "src_4ac097bb9ef85b65", "chunk_id": "4ac097bb9ef85b65000d0135b882bec0", "document_id": "doc_15f3e10c19f44c28b054c989619a6bb0", "filename": "A101-order.pdf", "page_number": 1, "block_type": "text", "language": "ch", "bbox": [146, 157, 1002, 1276], "excerpt": "Purchase order\nRecord ID: A101-order\nFICTIONAL EVALUATION DOCUMENT - NO REAL TRANSACTION\nProject\nAster\nGroup ID\nA101\nItem\nPump P-17\nOrder quantity\n12\nUnit\npieces\nContract reference\nA101-contract", "chunk_order": 0, "score": 0.03485314, "keyword_rank": 1, "vector_rank": 2, "lexical_score": 0.291333, "keyword_bm25": -7.5164801927815486, "keyword_match_modes": ["relaxed"], "rerank_rank": 2, "rerank_score": 0.9990302324295044}]}
+
+id: 15
+event: run.completed
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "final_text": "项目Aster（A101）合同约定采购12件Pump P-17。参考文件：A101-contract和A101-order。", "answer_type": "grounded", "citation_ids": ["src_b64c91d77cd0b871", "src_4ac097bb9ef85b65"]}
+
+id: 16
+event: workflow.stage
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "stage": "critic", "status": "completed", "passed": true}
+
+id: 17
+event: workflow.stage
+data: {"trace_id": "c1764f70fb794d0aa8ae002647201bc9", "stage": "report_writer", "status": "completed", "quality_passed": true}
+

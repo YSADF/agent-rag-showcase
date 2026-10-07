@@ -1,0 +1,52 @@
+id: 362
+event: run.status
+data: {"status": "queued", "trace_id": "3a8d75a739144852b6235b435ace8b45"}
+
+id: 363
+event: workflow.selected
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "skill_id": "document_qa", "skill_version": "1.0.0", "stages": ["supervisor", "planner", "document_analyst", "document_operator", "critic", "report_writer"], "budget": {"max_steps": 8, "timeout_seconds": 300, "max_input_tokens": 120000, "max_output_tokens": 16000, "max_cost_usd": 5.0}}
+
+id: 364
+event: workflow.stage
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "stage": "supervisor", "status": "started"}
+
+id: 365
+event: workflow.stage
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "stage": "planner", "status": "completed", "plan": ["retrieve_evidence", "execute_allowed_tools", "validate_grounding", "report_result"], "allowed_tools": ["search_knowledge", "get_document_context", "search_memory"]}
+
+id: 366
+event: workflow.stage
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "stage": "document_analyst", "status": "completed", "document_count": 0, "parallel_document_retrieval": true}
+
+id: 367
+event: workflow.stage
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "stage": "document_operator", "status": "started"}
+
+id: 368
+event: run.status
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "status": "running"}
+
+id: 369
+event: tool.requested
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "call_id": "call_690c33118a1dac15c25b48b63f1b8c74", "name": "search_knowledge", "arguments": {"query": "项目 Fern（F606）实际验收通过了多少件 Filter F-64？请给出数量并引用来源。", "top_k": 8}, "requires_approval": false}
+
+id: 370
+event: run.status
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "status": "tool_running"}
+
+id: 371
+event: tool.started
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "call_id": "call_690c33118a1dac15c25b48b63f1b8c74", "name": "search_knowledge"}
+
+id: 372
+event: tool.completed
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "call_id": "call_690c33118a1dac15c25b48b63f1b8c74", "name": "search_knowledge", "ok": true, "summary": "Retrieved 8 document sources", "artifact_ids": [], "error_code": null, "latency_ms": 185.22, "degraded_reasons": []}
+
+id: 373
+event: run.status
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "status": "running"}
+
+id: 374
+event: run.failed
+data: {"trace_id": "3a8d75a739144852b6235b435ace8b45", "error": "CompatibleAPIError"}
+

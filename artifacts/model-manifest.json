@@ -1,0 +1,230 @@
+{
+  "Qwen/Qwen2.5-7B-Instruct": [
+    {
+      "Path": "LICENSE",
+      "Size": 11343,
+      "Sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "Revision": "fa95f80e2d05cc354e0ff58e517fa8800a8a9261"
+    },
+    {
+      "Path": "config.json",
+      "Size": 663,
+      "Sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "Revision": "3fe289ea2828843e2d3f4f7449848eae7b1d8e7e"
+    },
+    {
+      "Path": "configuration.json",
+      "Size": 2,
+      "Sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "Revision": "9e90f9935d9f66837a549f7bae15b25ec6ea5649"
+    },
+    {
+      "Path": "generation_config.json",
+      "Size": 243,
+      "Sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    },
+    {
+      "Path": "merges.txt",
+      "Size": 1671839,
+      "Sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    },
+    {
+      "Path": "model-00001-of-00004.safetensors",
+      "Size": 3945441440,
+      "Sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    },
+    {
+      "Path": "model-00002-of-00004.safetensors",
+      "Size": 3864726352,
+      "Sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    },
+    {
+      "Path": "model-00003-of-00004.safetensors",
+      "Size": 3864726424,
+      "Sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    },
+    {
+      "Path": "model-00004-of-00004.safetensors",
+      "Size": 3556377672,
+      "Sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    },
+    {
+      "Path": "model.safetensors.index.json",
+      "Size": 27752,
+      "Sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    },
+    {
+      "Path": "tokenizer.json",
+      "Size": 7031645,
+      "Sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    },
+    {
+      "Path": "tokenizer_config.json",
+      "Size": 7305,
+      "Sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "Revision": "4d49b02f20440ba06b7f232b4d6b3efc4393cec4"
+    },
+    {
+      "Path": "vocab.json",
+      "Size": 2776833,
+      "Sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "Revision": "077a6aff06a7d75066ecc3abe12ce0d673873603"
+    }
+  ],
+  "Qwen/Qwen3-Embedding-0.6B": [
+    {
+      "Path": "1_Pooling/config.json",
+      "Size": 313,
+      "Sha256": "37bf193fa101f19101bfad9c31d3eb0f786e247b7b1e5cb7f007d730eed1ddbd",
+      "Revision": "c75dc100bea0a07420353465595ecfef791e7e83"
+    },
+    {
+      "Path": "config.json",
+      "Size": 727,
+      "Sha256": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9",
+      "Revision": "b5afe39ac0d47717f5104238e7df93635f36adec"
+    },
+    {
+      "Path": "config_sentence_transformers.json",
+      "Size": 215,
+      "Sha256": "10667c72ddb772627bf1780cb7f86af8e2ae0032b8c243c731172064105c6961",
+      "Revision": "c75dc100bea0a07420353465595ecfef791e7e83"
+    },
+    {
+      "Path": "configuration.json",
+      "Size": 73,
+      "Sha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "Revision": "b5afe39ac0d47717f5104238e7df93635f36adec"
+    },
+    {
+      "Path": "generation_config.json",
+      "Size": 117,
+      "Sha256": "28396d421a2108acce96383f6a7de78008f7f1b17f807958f3c14c51dbfb65fb",
+      "Revision": "b5afe39ac0d47717f5104238e7df93635f36adec"
+    },
+    {
+      "Path": "merges.txt",
+      "Size": 1671853,
+      "Sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "Revision": "b5afe39ac0d47717f5104238e7df93635f36adec"
+    },
+    {
+      "Path": "model.safetensors",
+      "Size": 1191586416,
+      "Sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+      "Revision": "5092237580d1545d466a2d454c09f18181c341ec"
+    },
+    {
+      "Path": "modules.json",
+      "Size": 349,
+      "Sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "Revision": "c75dc100bea0a07420353465595ecfef791e7e83"
+    },
+    {
+      "Path": "tokenizer.json",
+      "Size": 11423705,
+      "Sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+      "Revision": "c75dc100bea0a07420353465595ecfef791e7e83"
+    },
+    {
+      "Path": "tokenizer_config.json",
+      "Size": 9706,
+      "Sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+      "Revision": "b5afe39ac0d47717f5104238e7df93635f36adec"
+    },
+    {
+      "Path": "vocab.json",
+      "Size": 2776833,
+      "Sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "Revision": "b5afe39ac0d47717f5104238e7df93635f36adec"
+    }
+  ],
+  "Qwen/Qwen3-Reranker-0.6B": [
+    {
+      "Path": "1_LogitScore/config.json",
+      "Size": 57,
+      "Sha256": "73e3156450564d8a98b7e47bcf5aace0f29600828b51937da545571e84db3ff3",
+      "Revision": "0311d7b88fd535395d154b17fe08f85327306508"
+    },
+    {
+      "Path": "chat_template.jinja",
+      "Size": 741,
+      "Sha256": "6f682162495ec5b39fd9005c01b6aa2a74669379fe967039f1e2cbbe8752369d",
+      "Revision": "0311d7b88fd535395d154b17fe08f85327306508"
+    },
+    {
+      "Path": "config.json",
+      "Size": 727,
+      "Sha256": "d479c427a9ca5295218063d4f9aca4f297ab4ac27487cca7af42c84643d51ef0",
+      "Revision": "793e9a4d0c65b957e02923202124de8c768f3a50"
+    },
+    {
+      "Path": "config_sentence_transformers.json",
+      "Size": 325,
+      "Sha256": "6a153d6696f78fd588c1c728967f0b773ea869d3c6028f151ce71ebe49140762",
+      "Revision": "0311d7b88fd535395d154b17fe08f85327306508"
+    },
+    {
+      "Path": "configuration.json",
+      "Size": 73,
+      "Sha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+      "Revision": "793e9a4d0c65b957e02923202124de8c768f3a50"
+    },
+    {
+      "Path": "generation_config.json",
+      "Size": 214,
+      "Sha256": "81051cd3f6e77013827148d0b8a6ead93f8ac390d5ab805f849199f0af6a08db",
+      "Revision": "793e9a4d0c65b957e02923202124de8c768f3a50"
+    },
+    {
+      "Path": "merges.txt",
+      "Size": 1671853,
+      "Sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "Revision": "793e9a4d0c65b957e02923202124de8c768f3a50"
+    },
+    {
+      "Path": "model.safetensors",
+      "Size": 1191588280,
+      "Sha256": "27cd75a405b9c1b46b59abfd88aaa209e6fed2a1972cde9b70e7659537c5e65b",
+      "Revision": "b9862cbd5ada07d9132206b63692ea7601807eee"
+    },
+    {
+      "Path": "modules.json",
+      "Size": 280,
+      "Sha256": "6f13b6b4a89e577b591b2077bca40c67c26541a6740a8809267cb474f90806a9",
+      "Revision": "0311d7b88fd535395d154b17fe08f85327306508"
+    },
+    {
+      "Path": "sentence_bert_config.json",
+      "Size": 362,
+      "Sha256": "3234ebd224d492cbe8d55d5ec80a3f408451c4db3005bafb64fe1c51c763e01e",
+      "Revision": "0311d7b88fd535395d154b17fe08f85327306508"
+    },
+    {
+      "Path": "tokenizer.json",
+      "Size": 11422654,
+      "Sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "Revision": "793e9a4d0c65b957e02923202124de8c768f3a50"
+    },
+    {
+      "Path": "tokenizer_config.json",
+      "Size": 9706,
+      "Sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+      "Revision": "793e9a4d0c65b957e02923202124de8c768f3a50"
+    },
+    {
+      "Path": "vocab.json",
+      "Size": 2776833,
+      "Sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "Revision": "793e9a4d0c65b957e02923202124de8c768f3a50"
+    }
+  ]
+}
