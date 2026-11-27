@@ -1,23 +1,34 @@
 [
   {
+    "example": "examples/langgraph_flow.py",
+    "source_module": "agent_core/langgraph_runtime.py",
+    "source_commit": "cd3c11abee1ee3b1daeacfc584fe17cb70b1c0cd",
+    "source_sha256": "0d17cfdf853e03933191a262968ba5943a67a3892184ab3c8914185b133559c8",
+    "example_sha256": "6a8e56c9a264a2d0690354b184918368321ee3245d51af41c8c70ac7a7867510",
+    "adaptation": "Public StateGraph topology and checkpoint interface only. The persisted private runtime, model/tool loop, event store, credentials and business services are intentionally omitted."
+  },
+  {
     "example": "examples/rrf.py",
     "source_module": "rag_core/retrieval.py",
+    "source_commit": "cd3c11abee1ee3b1daeacfc584fe17cb70b1c0cd",
     "source_sha256": "d9d827cb9b4d63c9d341059d3464fa6844b80b715a99476c290af25bc774803c",
-    "example_sha256": "db591eb6c56a9241a02b58aa6a61d1fcf45ec95d1de01587b383825765ffe531",
-    "adaptation": "Conceptual rank-fusion core only. Production also adds lexical relevance, filtering, query variants, reranking and neighbours."
+    "example_sha256": "35975d8078a9323ea56ef7764b0b479ce980c1309ce16941bae46e4456d59b8d",
+    "adaptation": "Conceptual rank-fusion core only. Production also adds lexical relevance, filtering, query variants, reranking and neighbours. Formatting updated without changing behavior."
   },
   {
     "example": "examples/citation_guard.py",
     "source_module": "rag_core/client.py",
+    "source_commit": "cd3c11abee1ee3b1daeacfc584fe17cb70b1c0cd",
     "source_sha256": "27fde6202e7b09fc1f74e0df5de7c970eb3935402bd23b1bbe055fa36f3bcaf7",
-    "example_sha256": "3e7bc7f986ff64b36e2bc4f00f6444e56688b77efa2bf1f04c0053c7676db2c5",
-    "adaptation": "Simplified citation whitelist and answer-type constraints; semantic support is a separate check."
+    "example_sha256": "db68d3f0fc340a0efc752e97dc9fdd332037ea42ab7d2e31b993b3f5437e47be",
+    "adaptation": "Simplified citation whitelist and answer-type constraints; semantic support is a separate check. Formatting updated without changing behavior."
   },
   {
     "example": "examples/approval_gate.py",
     "source_module": "agent_core/runtime.py",
+    "source_commit": "cd3c11abee1ee3b1daeacfc584fe17cb70b1c0cd",
     "source_sha256": "10a8287c0c0bbe898f6bcd7379427c71fc064083facc4c06d57f6548dc5dbdf7",
-    "example_sha256": "4702ab43ea338e4ac3cc123dcc2378f59a1347e3df4da7317b719203a213d986",
-    "adaptation": "Minimal adaptation of persisted approval and idempotency. Atomic DB report insert only; does not claim exactly-once external delivery."
+    "example_sha256": "e65f9a88ee319d9ac7b5d96598c337bf65049caa70b13cc20d224b7f0e0ac09a",
+    "adaptation": "Minimal adaptation of persisted approval and idempotency. Atomic DB report insert only; does not claim exactly-once external delivery. Formatting updated without changing behavior."
   }
 ]
