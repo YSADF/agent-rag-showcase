@@ -1,5 +1,7 @@
 # 文档 Agent 与 RAG 系统
 
+> Document Agent & RAG showcase: LangGraph workflow, hybrid retrieval (FTS5 / vector + RRF + Rerank), cited answers, human approval, idempotent tool calls, resumable SSE. Evaluated end to end with a real local model (Qwen2.5-7B).
+
 面向合同、订单和扫描验收单，完成**带来源的问答、跨文档数量核对，以及需要人工审批的工具操作**。项目接入已有 OCR 服务，把扫描文档转换为可检索、可引用的证据，再由 LangGraph 工作流组织规划、检索、工具执行、质量校验与结果输出。
 
 **Python · FastAPI · LangGraph · SQLite / FTS5 · Qwen · SSE**
@@ -7,6 +9,39 @@
 [完整案例](CASE_STUDY.md) · [关键代码](examples/README.md) · [真实模型实测](EVALUATION.md) · [复现说明](REPRODUCE.md) · [OCR 项目](https://github.com/YSADF/ocr-document-showcase)
 
 > 本仓库是精选能力展示，不是完整业务系统。只公开 4 个小型代码片段、模型端点适配器、测试客户端、虚构语料和原始证据；不公开完整工具循环、MCP 服务、存储层、生产配置或客户数据。
+
+## 三分钟验证
+
+Python 3.11+，以下命令仅依赖标准库，无需 GPU、模型或 API Key：
+
+```bash
+git clone https://github.com/YSADF/agent-rag-showcase.git
+cd agent-rag-showcase
+python -m unittest discover -s tests -v   # 8 项公开测试
+python examples/rrf.py                    # 多路检索排名融合
+python examples/approval_gate.py          # 写操作审批与幂等
+python examples/citation_guard.py         # 引用白名单与证据不足
+python tools/score_results.py             # 重新计算 24 题真实模型实测指标
+```
+
+## 这个项目解决什么问题
+
+| 落地问题 | 做法 | 看哪里 |
+|---|---|---|
+| 答案无法溯源 | 知识块保留文档、页码、bbox；回答只能引用本次检索来源，证据不足时如实说明 | [citation_guard.py](examples/citation_guard.py)、[F606 案例](CASE_STUDY.md) |
+| 工具调用缺少管控 | 技能工具白名单、写操作人工审批、调用 ID 幂等，重复请求复用已有结果 | [approval_gate.py](examples/approval_gate.py) |
+| 多路检索如何融合 | 关键词与向量召回按排名做 RRF，再可选 Rerank 与邻块补全 | [rrf.py](examples/rrf.py) |
+| 长任务中断丢进度 | 状态、事件、检查点持久化；SSE 断线按游标续传 | [可靠性测试记录](artifacts/gpu-20261007/reliability.xml) |
+| 效果如何验证 | 真实本地模型跑 24 题，原始 SSE、评分脚本与人工辅助复核记录全部公开 | [EVALUATION.md](EVALUATION.md) |
+
+## 部署形态
+
+同一套代码按部署规模选择后端，同一请求只在一个后端内完成检索，不跨库融合：
+
+| 形态 | 存储与检索 | 队列 | 本仓库证据 |
+|---|---|---|---|
+| 单机／开发／演示 | SQLite + FTS5 + 向量召回 | 不使用 Redis | 本仓库实测所用 |
+| 多实例生产 | PostgreSQL + pg_trgm（中文宽松召回）+ pgvector | Redis + arq | 完整项目能力，**未纳入本轮公开实测** |
 
 ## 核心能力
 
@@ -69,22 +104,9 @@ flowchart LR
 
 工作流中的主要模型—工具循环位于 Operator，其他节点承担阶段控制与审计；**不宣称多个独立推理智能体协作**。Critic 使用同一个聊天模型，不视为独立评审。
 
-## 快速运行
+## 更多运行方式
 
-Python 3.11+。公开测试和 3 个独立算法示例仅依赖标准库，无需 GPU、模型或 API Key：
-
-```bash
-git clone https://github.com/YSADF/agent-rag-showcase.git
-cd agent-rag-showcase
-python -m unittest discover -s tests -v
-python examples/rrf.py
-python examples/citation_guard.py
-python examples/approval_gate.py
-python tools/score_results.py
-python tools/score_results.py --run-dir baseline-unconstrained
-```
-
-LangGraph 拓扑片段的可选编译方式见[关键代码说明](examples/README.md)。完整 Agent 服务不能由本展示仓库单独启动；真实模型评测的依赖与边界见[复现说明](REPRODUCE.md)。
+首轮（无 JSON 约束）的指标可用 `python tools/score_results.py --run-dir baseline-unconstrained` 重算。LangGraph 拓扑片段的可选编译方式见[关键代码说明](examples/README.md)。完整 Agent 服务不能由本展示仓库单独启动；真实模型评测的依赖与边界见[复现说明](REPRODUCE.md)。
 
 ## 真实模型可靠性对照
 
