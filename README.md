@@ -6,6 +6,8 @@
 
 **Python · FastAPI · LangGraph · SQLite / FTS5 · Qwen · SSE**
 
+> 作者：杨宝山｜大模型应用开发（RAG / Agent）。本项目由我独立建设，代码主要借助 Cursor、Claude、Codex 等 AI 编程工具完成；我负责需求拆解、技术决策与测试验证。
+
 [完整案例](CASE_STUDY.md) · [关键代码](examples/README.md) · [真实模型实测](EVALUATION.md) · [复现说明](REPRODUCE.md) · [OCR 项目](https://github.com/YSADF/ocr-document-showcase)
 
 > 本仓库是精选能力展示，不是完整业务系统。只公开 4 个小型代码片段、模型端点适配器、测试客户端、虚构语料和原始证据；不公开完整工具循环、MCP 服务、存储层、生产配置或客户数据。
